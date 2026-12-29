@@ -1,0 +1,57 @@
+{
+  "name": "qazaqscript-language",
+  "displayName": "QazaqScript Language Support",
+  "description": "QazaqScript тіліндегі .qzs файлдарына арналған синтаксистік бояу.",
+  "version": "0.1.0",
+  "publisher": "qazaqscript",
+  "icon": "images/qazaqscript.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qazaqscript/qazaqscript-vscode-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qazaqscript/qazaqscript-vscode-extension/issues"
+  },
+  "homepage": "https://github.com/qazaqscript/qazaqscript-vscode-extension#readme",
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "qazaqscript",
+    "qzs",
+    "kazakh",
+    "syntax highlighting"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "files": [
+    "README.md",
+    "CHANGELOG.md",
+    "language-configuration.json",
+    "syntaxes/qazaqscript.tmLanguage.json",
+    "images/qazaqscript.png"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "qazaqscript",
+        "aliases": [
+          "QazaqScript",
+          "qazaqscript"
+        ],
+        "extensions": [
+          ".qzs"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "qazaqscript",
+        "scopeName": "source.qazaqscript",
+        "path": "./syntaxes/qazaqscript.tmLanguage.json"
+      }
+    ]
+  }
+}

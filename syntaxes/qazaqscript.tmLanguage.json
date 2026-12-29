@@ -1,0 +1,144 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "QazaqScript",
+  "scopeName": "source.qazaqscript",
+  "patterns": [
+    {"include": "#comments"},
+    {"include": "#strings"},
+    {"include": "#function-declaration"},
+    {"include": "#variable-declaration"},
+    {"include": "#type-declaration"},
+    {"include": "#constants"},
+    {"include": "#types"},
+    {"include": "#keywords"},
+    {"include": "#builtins"},
+    {"include": "#function-calls"},
+    {"include": "#numbers"},
+    {"include": "#operators"},
+    {"include": "#punctuation"}
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.qazaqscript",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.qazaqscript",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.qazaqscript",
+      "begin": "\"",
+      "end": "\"",
+      "applyEndPatternLast": true,
+      "patterns": [
+        {
+          "name": "constant.character.escape.qazaqscript",
+          "match": "\\\\(?:[\\\\\"nrt0]|u\\{[0-9A-Fa-f]+\\})"
+        }
+      ]
+    },
+    "function-declaration": {
+      "match": "\\b(amal)\\s+([A-Za-z_][A-Za-z0-9_]*)\\s*(?=\\()",
+      "captures": {
+        "1": {"name": "storage.type.function.qazaqscript"},
+        "2": {"name": "entity.name.function.qazaqscript"}
+      }
+    },
+    "variable-declaration": {
+      "match": "\\b(ozg|turaq)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+      "captures": {
+        "1": {"name": "storage.modifier.qazaqscript"},
+        "2": {"name": "variable.other.qazaqscript"}
+      }
+    },
+    "type-declaration": {
+      "match": "\\b(tur)\\s+([A-Za-z_][A-Za-z0-9_]*)",
+      "captures": {
+        "1": {"name": "storage.type.qazaqscript"},
+        "2": {"name": "entity.name.type.qazaqscript"}
+      }
+    },
+    "constants": {
+      "name": "constant.language.qazaqscript",
+      "match": "\\b(?:aqiqat|jalgan|bos)\\b"
+    },
+    "types": {
+      "name": "storage.type.qazaqscript",
+      "match": "\\b(?:Bait|QysqaSan|San|OnBolshek|Tanba|Matin|Buldik|Bos|Zhinaq|Keste|Mumkin|Natije|Bar|Joq|Jaqsy|Qate|Kate|NolgeBoluKate|SanAinaldyruKate|IndeksSheginenTysKate|StekToluKate|JadJetispeuKate|BolimQolzhetpeuKate|UaqytShekteuKate|AsynkToqtatuKate|BytekodKate)\\b"
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.qazaqscript",
+          "match": "\\b(?:eger|bolmasa|basqa_eger|qaitala|toqtat|jalgastyr|synap|ustap|aqyr)\\b"
+        },
+        {
+          "name": "keyword.operator.word.qazaqscript",
+          "match": "\\b(?:zhane|nemese|emes|turinde)\\b"
+        },
+        {
+          "name": "keyword.other.qazaqscript",
+          "match": "\\b(?:asynk|qait|jukteu|qate_tasta|oz)\\b"
+        }
+      ]
+    },
+    "builtins": {
+      "name": "support.function.builtin.qazaqscript",
+      "match": "\\bshygaru\\b"
+    },
+    "function-calls": {
+      "name": "entity.name.function.call.qazaqscript",
+      "match": "\\b[A-Za-z_][A-Za-z0-9_]*(?=\\s*\\()"
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.integer.hexadecimal.qazaqscript",
+          "match": "\\b0[xX][0-9A-Fa-f](?:_?[0-9A-Fa-f])*\\b"
+        },
+        {
+          "name": "constant.numeric.integer.binary.qazaqscript",
+          "match": "\\b0[bB][01](?:_?[01])*\\b"
+        },
+        {
+          "name": "constant.numeric.integer.octal.qazaqscript",
+          "match": "\\b0[oO][0-7](?:_?[0-7])*\\b"
+        },
+        {
+          "name": "constant.numeric.qazaqscript",
+          "match": "\\b(?:[0-9](?:_?[0-9])*(?:\\.[0-9](?:_?[0-9])*)?|\\.[0-9](?:_?[0-9])*)(?:[eE][+-]?[0-9](?:_?[0-9])*)?\\b"
+        }
+      ]
+    },
+    "operators": {
+      "name": "keyword.operator.qazaqscript",
+      "match": "(?:==|!=|<=|>=|[+*/%=?<>-])"
+    },
+    "punctuation": {
+      "patterns": [
+        {
+          "name": "punctuation.section.block.begin.qazaqscript",
+          "match": "[({\\[]"
+        },
+        {
+          "name": "punctuation.section.block.end.qazaqscript",
+          "match": "[)}\\]]"
+        },
+        {
+          "name": "punctuation.terminator.qazaqscript",
+          "match": ";"
+        },
+        {
+          "name": "punctuation.separator.qazaqscript",
+          "match": "[:,.]"
+        }
+      ]
+    }
+  }
+}
