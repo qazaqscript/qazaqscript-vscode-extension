@@ -30,7 +30,8 @@
     "CHANGELOG.md",
     "language-configuration.json",
     "syntaxes/qazaqscript.tmLanguage.json",
-    "images/qazaqscript.png"
+    "images/qazaqscript.png",
+    "images/qazaqscript-language-support.png"
   ],
   "contributes": {
     "languages": [
