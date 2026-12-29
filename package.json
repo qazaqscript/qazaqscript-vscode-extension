@@ -1,6 +1,6 @@
 {
   "name": "qazaqscript-language",
-  "displayName": "QazaqScript Language Support",
+  "displayName": "QazaqScript: .qzs Syntax Highlighter",
   "description": "QazaqScript тіліндегі .qzs файлдарына арналған синтаксистік бояу.",
   "version": "0.1.0",
   "publisher": "qazaqscript",

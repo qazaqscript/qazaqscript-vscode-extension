@@ -1,4 +1,4 @@
-# QazaqScript Language Support
+# QazaqScript: .qzs Syntax Highlighter
 
 VS Code кеңейтімі `.qzs` файлдары үшін QazaqScript синтаксисін бояйды. Мәтіндік грамматика тілдің 0.7-draft спецификациясына сүйенеді.
 
