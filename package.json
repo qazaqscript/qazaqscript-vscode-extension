@@ -2,7 +2,7 @@
   "name": "qazaqscript-language",
   "displayName": "QazaqScript: .qzs Syntax Highlighter",
   "description": "QazaqScript тіліндегі .qzs файлдарына арналған синтаксистік бояу.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "qazaqscript",
   "icon": "images/qazaqscript.png",
   "repository": {
@@ -31,6 +31,7 @@
     "language-configuration.json",
     "syntaxes/qazaqscript.tmLanguage.json",
     "images/qazaqscript.png",
+    "images/qzs.png",
     "images/qazaqscript-language-support.png"
   ],
   "contributes": {
@@ -44,6 +45,7 @@
         "extensions": [
           ".qzs"
         ],
+        "icon": {"light": "./images/qzs.png", "dark": "./images/qzs.png"},
         "configuration": "./language-configuration.json"
       }
     ],
